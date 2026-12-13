@@ -32,6 +32,7 @@ A collection of awesome things regarding chat bots
 - [Mitsuku](http://www.mitsuku.com/)
 - [Microsoft XiaoIce in Chinese ](http://www.msxiaoice.com/DesktopLanding)
 - [Microsoft Tay](https://twitter.com/tayandyou)
+- [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian open source (MIT) rule-based chatbot for Android, with no AI and no language model. It learns from conversation, builds its own sentences and researches public sources internally. Website: https://yoio.is-a.software
 
 ## Chatbot tools
 - [TuringRobot－The most intelligent robot brain](http://www.tuling123.com/)
