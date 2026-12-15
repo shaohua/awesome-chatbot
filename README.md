@@ -37,6 +37,7 @@ A collection of awesome things regarding chat bots
 - [TuringRobot－The most intelligent robot brain](http://www.tuling123.com/)
 - [Facebook Messenger DevKit](https://github.com/olegakbarov/facebook-messenger-devkit)
 - [Broid - Multiple Messaging Channels with One OpenSource Language.](https://github.com/broidHQ/integrations/tree/master)
+- [AIVideoChat - Browser real-time AI voice and video calls with no-login voice preview.](https://aivideochat.im/character-ai-video-call)
 
 ## Note:
 - Resources gathered during a hackathon
