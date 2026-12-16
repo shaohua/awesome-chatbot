@@ -32,6 +32,7 @@ A collection of awesome things regarding chat bots
 - [Mitsuku](http://www.mitsuku.com/)
 - [Microsoft XiaoIce in Chinese ](http://www.msxiaoice.com/DesktopLanding)
 - [Microsoft Tay](https://twitter.com/tayandyou)
+- [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) - Open-source WhatsApp ordering chatbot with menu-based conversations, SQLite state, and optional AI order parsing.
 
 ## Chatbot tools
 - [TuringRobot－The most intelligent robot brain](http://www.tuling123.com/)
